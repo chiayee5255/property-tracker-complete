@@ -1,0 +1,1 @@
+export default function Chart() { return <div>Chart Component (dynamic from database)</div>; }

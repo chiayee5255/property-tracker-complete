@@ -1,0 +1,1 @@
+export default function PaymentForm() { return <div>Payment Form: Amount, Commission, Paid / Unpaid (saved to database)</div>; }

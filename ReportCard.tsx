@@ -1,0 +1,1 @@
+export default function ReportCard() { return <div>Reports: Conversion Rate & Customer Source Statistics (dynamic)</div>; }
